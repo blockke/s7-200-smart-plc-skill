@@ -1,0 +1,4 @@
+- insert:
+    - id: s7-200-smart-plc-skill
+      name: s7-200-smart-plc-skill
+      config: {}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "S7-200 SMART PLC 编程",
+    "description": "西门子 S7-200 SMART PLC（STEP 7-Micro/WIN SMART）编程技能：LAD/STL/FBD 程序设计、I/O 与 V 区地址规划、定时器/计数器选型、模拟量标定、PID、高速计数器、PTO/PWM 脉冲输出与 Modbus/USS/PPI/自由口/以太网通信，附 STL 静态检查器与定时器选型计算器。"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "s7-200-smart-plc-skill",
+  "version": "1.0.2",
+  "description": "Siemens S7-200 SMART PLC programming skill for DeepSeek Harness (STEP 7-Micro/WIN SMART): LAD/STL/FBD design, I/O and V memory addressing, timer/counter selection, analog scaling, PID, HSC, PTO/PWM, and Modbus/USS/PPI/freeport/Ethernet communication, with an STL static checker and timer calculator.",
+  "type": "module",
+  "main": "index.js",
+  "icon": "s7200smartskill.png",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./s7200smartskill.png"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/",
+    "SKILL.md",
+    "references/",
+    "scripts/",
+    "s7200smartskill.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blockke/s7-200-smart-plc-skill"
+  },
+  "keywords": [
+    "s7-200-smart",
+    "plc",
+    "siemens",
+    "micro-win",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

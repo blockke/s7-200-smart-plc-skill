@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "S7-200 SMART PLC programming",
+    "description": "Siemens S7-200 SMART PLC programming skill (STEP 7-Micro/WIN SMART): LAD/STL/FBD design, I/O and V memory addressing, timer/counter selection, analog scaling, PID, HSC, PTO/PWM, and Modbus/USS/PPI/freeport/Ethernet communication, with an STL static checker and timer calculator."
+  }
+}
